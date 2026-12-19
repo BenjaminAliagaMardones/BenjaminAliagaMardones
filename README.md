@@ -21,7 +21,7 @@
 <td valign="middle">
 <h4>Hi! I'm <strong>Benjamin Aliaga</strong>, a computer engineering student from <strong>Chile</strong> 🇨🇱</h4>
 🌐 Passionate about <strong>networks and the cloud</strong> <br>
-🎓 Currently in my <strong>2nd year</strong> of Computer Engineering <br>
+🎓 Currently in my <strong>3nd year</strong> of Computer Engineering <br>
 📚 Taking my first steps into <strong>cloud networking</strong> and loving it.
 </td>
 <td>
